@@ -1,0 +1,7 @@
+﻿# SSTImap 图形化安全测试工具运行与构建依赖（Python 3.10+；本机使用 3.12）
+requests>=2.27
+urllib3>=1.26
+mechanize>=0.4.8,<0.5
+html5lib>=1.1
+# 仅打包时需要
+pyinstaller

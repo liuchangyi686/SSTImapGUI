@@ -1,0 +1,17 @@
+﻿# Build outputs / local release packages
+dist/
+build/
+release/
+*.log
+
+# Runtime data (SSTImap logs / generated user data)
+userdata/
+.sstimap/
+sstimap.log
+
+# Python caches / editors
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
